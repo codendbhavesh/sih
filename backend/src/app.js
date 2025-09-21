@@ -18,7 +18,11 @@ app.use(
 app.use(cookieParser());
 
 import userRoutes from './routes/user.routes.js';
+import eventRoutes from './routes/event.route.js';
+import postRoutes from './routes/post.route.js';
 
 app.use('/api/v1/user', userRoutes);
+app.use('/api/v1/event', eventRoutes);
+app.use('/api/v1/post', postRoutes);
 
 export { app };
