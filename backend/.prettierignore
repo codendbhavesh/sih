@@ -1,0 +1,41 @@
+# Ignore build output
+dist
+build
+out
+coverage
+
+# Ignore dependencies
+node_modules
+
+# Ignore lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore environment files
+.env
+.env.*
+!.env.example
+
+# Ignore assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+*.mp4
+*.mp3
+*.woff
+*.woff2
+*.ttf
+*.eot
+
+# Ignore configs that shouldn't be prettified
+*.log
+*.min.js
+*.min.css
+
+# Ignore git + misc
+.git
+.cache
